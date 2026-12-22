@@ -2,7 +2,7 @@
 ## Title: MySlot
 ## Notes: Export/Import action bars, macros and key bindings. Feedback farmer1992@gmail.com
 ## Author: tg123 (3.3.5a core), packaged by Claude
-## Version: 3.5
+## Version: 3.5.1
 ## SavedVariables: MySlotDB
 
 libs\LibStub\LibStub.lua
